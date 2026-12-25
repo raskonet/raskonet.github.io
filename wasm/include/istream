@@ -1,0 +1,63 @@
+// The part of <istream> and <sstream> that smtc uses, over a std::string and without locales.
+#pragma once
+#include <iosfwd>
+#include <string>
+
+_LIBCPP_BEGIN_NAMESPACE_STD
+
+template <>
+class basic_istream<char, char_traits<char>> {
+ public:
+  explicit basic_istream(string s) : s_(std::move(s)) {}
+  explicit operator bool() const { return ok_; }
+
+  // Reads up to and past the next newline.
+  bool line(string& out) {
+    ok_ = i_ < s_.size();
+    if (!ok_) return false;
+    const size_t end = std::min(s_.find('\n', i_), s_.size());
+    out = s_.substr(i_, end - i_);
+    i_ = end + 1;
+    return true;
+  }
+
+  friend basic_istream& operator>>(basic_istream& in, string& word) {
+    const char* space = " \t\r\n\v\f";
+    word.clear();
+    const size_t start = in.s_.find_first_not_of(space, std::min(in.i_, in.s_.size()));
+    in.ok_ = start != string::npos;
+    if (!in.ok_) return in;
+    in.i_ = std::min(in.s_.find_first_of(space, start), in.s_.size());
+    word = in.s_.substr(start, in.i_ - start);
+    return in;
+  }
+
+ private:
+  string s_;
+  size_t i_ = 0;
+  bool ok_ = true;
+};
+
+inline istream& getline(istream& in, string& line) {
+  if (!in.line(line)) line.clear();
+  return in;
+}
+
+template <>
+class basic_istringstream<char, char_traits<char>, allocator<char>> : public istream {
+ public:
+  using istream::istream;
+};
+
+template <>
+class basic_ostringstream<char, char_traits<char>, allocator<char>> {
+ public:
+  basic_ostringstream& operator<<(const string& s) { return s_ += s, *this; }
+  basic_ostringstream& operator<<(const char* s) { return s_ += s, *this; }
+  string str() const { return s_; }
+
+ private:
+  string s_;
+};
+
+_LIBCPP_END_NAMESPACE_STD

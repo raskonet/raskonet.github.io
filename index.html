@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Rakshith Shetty</title>
+    <meta name="description" content="Flowers among the kolam." />
+    <meta name="theme-color" content="#4a1614" />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-8 -8 16 16'%3E%3Crect x='-8' y='-8' width='16' height='16' fill='%234a1614'/%3E%3Cg fill='%23f7aa1c'%3E%3Cellipse cx='4' rx='3.5' ry='2.2'/%3E%3Cellipse cx='-4' rx='3.5' ry='2.2'/%3E%3Cellipse cy='4' rx='2.2' ry='3.5'/%3E%3Cellipse cy='-4' rx='2.2' ry='3.5'/%3E%3C/g%3E%3Ccircle r='1.4' fill='%23faf1e2'/%3E%3C/svg%3E" />
+    <link rel="stylesheet" href="site.css" />
+  </head>
+  <body>
+    <header>
+      <div id="who">
+        <h1>Rakshith Shetty</h1>
+        <p>fitting models to our machines</p>
+      </div>
+      <button id="kolam" type="button" aria-label="A kolam with flowers growing in it. Press to sow it again.">
+        <canvas id="field"></canvas>
+      </button>
+      <nav>
+        <a href="mailto:shettyrakshith610@gmail.com">email</a>
+        <a href="https://github.com/raskonet">github</a>
+        <a href="https://www.linkedin.com/in/rakshshetty/">linkedin</a>
+        <a href="resume.pdf">résumé</a>
+      </nav>
+      <a id="more" href="#garden">more ↓</a>
+    </header>
+    <picture>
+      <source media="(max-width: 480px)" srcset="paintings/garden-430.webp" />
+      <source media="(max-width: 960px)" srcset="paintings/garden-900.webp" />
+      <source media="(max-width: 1700px)" srcset="paintings/garden-1440.webp" />
+      <img id="garden" src="paintings/garden-2560.webp" alt="A garden of poppies, marigolds, cosmos and daisies at dusk, in oils." />
+    </picture>
+    <main>
+      <div id="soil" role="img" aria-label="The earth the garden stands in. Roots grow down through it, past an ant nest, a sleeping rabbit and moles walking in their tunnels, and a boat with its lamp still lit. Far down it gives way to water, with koi and jellyfish, lit from the core of the world.">
+        <picture>
+          <source media="(max-width: 400px)" srcset="paintings/soil-380.webp" />
+          <source media="(max-width: 480px)" srcset="paintings/soil-430.webp" />
+          <source media="(max-width: 640px)" srcset="paintings/soil-560.webp" />
+          <source media="(max-width: 960px)" srcset="paintings/soil-800.webp" />
+          <source media="(max-width: 1110px)" srcset="paintings/soil-1040.webp" />
+          <source media="(max-width: 1280px)" srcset="paintings/soil-1200.webp" />
+          <source media="(max-width: 1430px)" srcset="paintings/soil-1366.webp" />
+          <source media="(max-width: 1700px)" srcset="paintings/soil-1500.webp" />
+          <source media="(max-width: 2200px)" srcset="paintings/soil-1920.webp" />
+          <img src="paintings/soil-2560.webp" alt="" />
+        </picture>
+      </div>
+      <section>
+        <h2>what inspires me</h2>
+        <div>
+          <ul class="books">
+            <li><img src="covers/vagabond.jpg" width="328" height="475" loading="lazy" alt="" /> <cite>Vagabond</cite> <small>Takehiko Inoue</small></li>
+            <li><img src="covers/the-motorcycle-diaries.jpg" width="316" height="494" loading="lazy" alt="" /> <cite>The Motorcycle Diaries</cite> <small>Ernesto Che Guevara</small></li>
+          </ul>
+          <p>I’ll fill in more as I remember things.</p>
+        </div>
+      </section>
+      <section>
+        <h2>what I’m doing right now</h2>
+        <div>
+          <ul>
+            <li><a href="https://neuronaldynamics.epfl.ch/"><cite>Neuronal Dynamics</cite></a> <small>Gerstner, Kistler, Naud, Paninski</small></li>
+            <li><a href="https://ocw.mit.edu/courses/6-262-discrete-stochastic-processes-spring-2011/"><cite>Discrete Stochastic Processes</cite></a> <small>MIT 6.262</small></li>
+          </ul>
+        </div>
+      </section>
+      <section>
+        <h2>paths I’ve walked</h2>
+        <div>
+          <ul>
+            <li><a href="https://www.cs.cornell.edu/courses/cs6120/2025fa/self-guided/"><cite>Advanced Compilers</cite></a> <small>Adrian Sampson, Cornell</small></li>
+          </ul>
+        </div>
+      </section>
+      <section>
+        <h2>tech resources I’ve enjoyed</h2>
+        <div>
+          <h3>tier 1</h3>
+          <ul>
+            <li><cite>Programming Massively Parallel Processors</cite> <small>Hwu, Kirk, El Hajj</small></li>
+            <li><a href="https://fplaunchpad.org/ocaml_nptel/"><cite>Functional Programming with OCaml</cite></a> <small>FP Launchpad</small></li>
+            <li><a href="https://pdos.csail.mit.edu/6.824/"><cite>Distributed Systems</cite></a> <small>MIT 6.5840</small></li>
+            <li><a href="https://jax-ml.github.io/scaling-book/"><cite>How to Scale Your Model</cite></a> <small>the JAX scaling book</small></li>
+          </ul>
+          <h3>tier 2</h3>
+          <ul>
+            <li><a href="https://jarvislabs.ai/blog"><cite>Jarvislabs blogs</cite></a> <small>LLM inference</small></li>
+            <li><a href="https://mml-book.github.io/"><cite>Mathematics for Machine Learning</cite></a> <small>Deisenroth, Faisal, Ong</small></li>
+            <li><a href="https://www.statlearning.com/"><cite>An Introduction to Statistical Learning</cite></a> <small>James, Witten, Hastie, Tibshirani</small></li>
+          </ul>
+        </div>
+      </section>
+      <section>
+        <h2>reading list</h2>
+        <div>
+          <h3>tier 1</h3>
+          <ul class="books">
+            <li><img src="covers/the-stranger.jpg" width="287" height="494" loading="lazy" alt="" /> <cite>The Stranger</cite> <small>Albert Camus</small></li>
+            <li><img src="covers/yoga-sutras.jpg" width="342" height="494" loading="lazy" alt="" /> <cite>Yoga Sutras</cite> <small>Patanjali</small></li>
+            <li><img src="covers/bhagavad-gita.jpg" width="309" height="469" loading="lazy" alt="" /> <cite>Bhagavad Gita</cite></li>
+            <li><img src="covers/lord-of-the-flies.jpg" width="310" height="494" loading="lazy" alt="" /> <cite>Lord of the Flies</cite> <small>William Golding</small></li>
+            <li><img src="covers/mahabharata.jpg" width="325" height="500" loading="lazy" alt="" /> <cite>Mahabharata</cite> <small>Vyasa</small></li>
+          </ul>
+          <h3>tier 2</h3>
+          <ul class="books">
+            <li><img src="covers/mind-master.jpg" width="306" height="494" loading="lazy" alt="" /> <cite>Mind Master</cite> <small>Viswanathan Anand</small></li>
+            <li><img src="covers/siddhartha.jpg" width="315" height="494" loading="lazy" alt="" /> <cite>Siddhartha</cite> <small>Hermann Hesse</small></li>
+            <li><img src="covers/white-nights.jpg" width="339" height="494" loading="lazy" alt="" /> <cite>White Nights</cite> <small>Fyodor Dostoevsky</small></li>
+            <li><img src="covers/one-hundred-years-of-solitude.jpg" width="305" height="475" loading="lazy" alt="" /> <cite>One Hundred Years of Solitude</cite> <small>Gabriel García Márquez</small></li>
+            <li><img src="covers/harry-potter.jpg" width="307" height="500" loading="lazy" alt="" /> <cite>Harry Potter</cite> <small>J. K. Rowling</small></li>
+            <li><img src="covers/ramayana.jpg" width="323" height="500" loading="lazy" alt="" /> <cite>Ramayana</cite> <small>Valmiki</small></li>
+            <li><img src="covers/animal-farm.jpg" width="301" height="500" loading="lazy" alt="" /> <cite>Animal Farm</cite> <small>George Orwell</small></li>
+            <li><img src="covers/cant-hurt-me.jpg" width="324" height="500" loading="lazy" alt="" /> <cite>Can’t Hurt Me</cite> <small>David Goggins</small></li>
+          </ul>
+          <h3>tier 3</h3>
+          <ul class="books">
+            <li><img src="covers/pride-and-prejudice.jpg" width="251" height="394" loading="lazy" alt="" /> <cite>Pride and Prejudice</cite> <small>Jane Austen</small></li>
+            <li><img src="covers/the-3-mistakes-of-my-life.jpg" width="306" height="469" loading="lazy" alt="" /> <cite>The 3 Mistakes of My Life</cite> <small>Chetan Bhagat</small></li>
+            <li><img src="covers/light-on-yoga.jpg" width="318" height="494" loading="lazy" alt="" /> <cite>Light on Yoga</cite> <small>B. K. S. Iyengar</small></li>
+            <li><img src="covers/the-shiva-trilogy.jpg" width="267" height="405" loading="lazy" alt="" /> <cite>The Shiva Trilogy</cite> <small>Amish Tripathi</small></li>
+            <li><img src="covers/the-almanack-of-naval-ravikant.jpg" width="324" height="500" loading="lazy" alt="" /> <cite>The Almanack of Naval Ravikant</cite> <small>Eric Jorgenson</small></li>
+            <li><img src="covers/the-diary-of-a-young-girl.jpg" width="319" height="500" loading="lazy" alt="" /> <cite>The Diary of a Young Girl</cite> <small>Anne Frank</small></li>
+            <li><img src="covers/percy-jackson.jpg" width="318" height="471" loading="lazy" alt="" /> <cite>Percy Jackson</cite> <small>Rick Riordan</small></li>
+            <li><img src="covers/rich-dad-poor-dad.jpg" width="332" height="500" loading="lazy" alt="" /> <cite>Rich Dad Poor Dad</cite> <small>Robert Kiyosaki</small></li>
+          </ul>
+        </div>
+      </section>
+    </main>
+    <!-- wasm cannot touch the page by itself. This hands it the time, the size and touches, and copies its pixels out. -->
+    <script type="module">
+      // More than four books make a shelf that slides, so that the page keeps its height and the painting its shape.
+      for (const shelf of document.querySelectorAll(".books:has(li:nth-child(5))")) {
+        const more = document.createElement("button");
+        more.type = "button";
+        more.className = "more";
+        const name = shelf.previousElementSibling?.textContent ?? "";
+        const atEnd = () => shelf.scrollLeft + shelf.clientWidth > shelf.scrollWidth - 8;
+        const label = () => {
+          more.textContent = atEnd() ? "← back" : "see more →";
+          more.setAttribute("aria-label", `${atEnd() ? "back" : "see more"}, ${name}`);
+        };
+        more.addEventListener("click", () => (atEnd() ? shelf.scrollTo({ left: 0 }) : shelf.scrollBy({ left: shelf.clientWidth })));
+        shelf.addEventListener("scroll", label, { passive: true });
+        for (const cover of shelf.querySelectorAll("img")) cover.loading = "eager"; // or they would come in late as it slides
+        label();
+        shelf.before(more);
+      }
+
+      const { instance, module } = await WebAssembly.instantiateStreaming(fetch("page.wasm"));
+      const page = instance.exports;
+      const button = document.querySelector("#kolam");
+      const canvas = document.querySelector("#field");
+      const context = canvas.getContext("2d");
+      const still = matchMedia("(prefers-reduced-motion: reduce)");
+      page.start(still.matches);
+
+      let pending = 0;
+      let timer = 0;
+      const draw = (now) => {
+        const wait = page.frame(now, still.matches);
+        const bytes = new Uint8ClampedArray(page.memory.buffer, page.pixels_ptr(), canvas.width * canvas.height * 4);
+        context.putImageData(new ImageData(bytes, canvas.width, canvas.height), 0, 0);
+        pending = 0;
+        if (wait === 0) wake();
+        else if (wait > 0) timer = setTimeout(wake, wait);
+      };
+      let seen = true;
+      const wake = () => {
+        clearTimeout(timer);
+        if (seen) pending ||= requestAnimationFrame(draw);
+      };
+      new ResizeObserver(([entry]) => {
+        const width = Math.max(1, Math.min(1200, Math.round(entry.contentRect.width * devicePixelRatio)));
+        if (width === canvas.width) return;
+        canvas.width = canvas.height = width;
+        page.resize(width);
+        wake();
+      }).observe(canvas);
+      new IntersectionObserver(([entry]) => {
+        seen = entry.isIntersecting; // time stops while the kolam is scrolled away
+        wake();
+      }).observe(canvas);
+      const touch = (event, dragging) => {
+        const box = canvas.getBoundingClientRect();
+        page.touch((event.clientX - box.left) / box.width, (event.clientY - box.top) / box.height, dragging);
+        wake();
+      };
+      // A finger may be about to scroll, so it plants on the click that ends a tap. Mouse and pen also draw.
+      let finger = false;
+      button.addEventListener("pointerdown", (event) => {
+        finger = event.pointerType === "touch";
+        if (event.button || finger) return;
+        button.setPointerCapture(event.pointerId);
+        touch(event, false);
+      });
+      button.addEventListener("pointermove", (event) => {
+        if (button.hasPointerCapture(event.pointerId)) touch(event, true);
+      });
+      button.addEventListener("lostpointercapture", () => {
+        page.release();
+        wake();
+      });
+      button.addEventListener("click", (event) => {
+        if (!event.detail) page.sow_again(); // a key
+        else if (finger) {
+          touch(event, false);
+          page.release();
+        }
+        wake();
+      });
+
+      // The ground is a picture, painted beforehand by paintings/paint.mjs. Over it, roots grow down as far as has been
+      // scrolled to, and creatures move while they are in sight. Both come from the seed and the words it was painted with.
+      const under = document.querySelector("#soil");
+      const ground = under.querySelector("img");
+      const plans = await (await fetch("paintings/soils.json")).json();
+      const above = document.createElement("canvas"); // the creatures, over the part of the ground in sight
+      const air = above.getContext("2d");
+      const kStrip = 400;
+      let strips = [];
+      let poses = [];
+      let plan;
+      let start = 0;
+      let task = 0;
+      let looking = false;
+      let painter;
+      let front = 0;
+      let last = 0;
+      let time = 0;
+
+      const show = (from, to) => {
+        from = Math.max(0, Math.floor(from));
+        to = Math.min(plan.height, Math.ceil(to));
+        if (from >= to) return;
+        const all = new ImageData(new Uint8ClampedArray(page.memory.buffer, start, plan.width * plan.height * 4), plan.width, plan.height);
+        for (let i = Math.floor(from / kStrip); i * kStrip < to; i++) {
+          const y0 = Math.max(from, i * kStrip);
+          strips[i].putImageData(all, 0, -i * kStrip, 0, y0, plan.width, Math.min(to, (i + 1) * kStrip) - y0);
+        }
+      };
+
+      const frame = (now) => {
+        task = 0;
+        if (!looking || !plan) return;
+        const seconds = Math.min(0.05, (now - last) / 1000);
+        last = now;
+        const box = under.getBoundingClientRect();
+        const unit = plan.height / box.height; // the picture is stretched a little to fit
+        const top = -box.top * unit;
+        const bottom = (innerHeight - box.top) * unit;
+        // Roots above the window are grown already; those in it take their time.
+        const goal = bottom + 300 * unit; // they thicken for a while after they arrive
+        if (still.matches) front = Infinity;
+        else front = Math.max(front, Math.min(goal, Math.max(front, top) + seconds * 420 * unit));
+        let from = Infinity;
+        let to = 0;
+        const until = performance.now() + 6;
+        let more = 1;
+        while (more && performance.now() < until) {
+          more = page.soil_grow(front);
+          from = Math.min(from, page.soil_top());
+          to = Math.max(to, page.soil_bottom());
+        }
+        show(from, to);
+
+        if (!still.matches) time += seconds;
+        const tall = Math.ceil(innerHeight * 1.5 * unit);
+        if (above.height !== tall || above.width !== plan.width) {
+          above.width = plan.width;
+          above.height = tall;
+        }
+        above.style.height = `${tall / unit}px`;
+        // It moves in steps, with room to spare, so that scrolling does not shake what is on it.
+        const step = innerHeight / 4;
+        const at = Math.floor(-box.top / step) * step;
+        above.style.top = `${at}px`;
+        air.setTransform(1, 0, 0, 1, 0, 0);
+        air.clearRect(0, 0, plan.width, tall);
+        const count = page.creatures_at(time, at * unit, at * unit + tall, top, bottom);
+        const seen = new Float32Array(page.memory.buffer, page.creatures_ptr(), count * 8);
+        for (let i = 0; i < seen.length; i += 8) {
+          const pose = poses[seen[i]];
+          if (!pose) continue; // not painted yet
+          air.setTransform(seen[i + 1], seen[i + 2], seen[i + 3], seen[i + 4], seen[i + 5], seen[i + 6] - at * unit);
+          air.globalAlpha = seen[i + 7];
+          air.drawImage(pose, -pose.width / 2, -pose.height / 2);
+        }
+        if (!still.matches || more || poses.length < page.pose_count()) task = requestAnimationFrame(frame);
+      };
+      const live = () => {
+        if (plan && looking && !task) task = requestAnimationFrame(frame);
+      };
+
+      // A worker paints the creatures, with a page.wasm of its own, so that nothing stutters meanwhile.
+      const studio = URL.createObjectURL(new Blob([`
+        onmessage = async ({ data: { module, plan } }) => {
+          const page = (await WebAssembly.instantiate(module)).exports;
+          page.soil_start(plan.width, plan.height, plan.unit, plan.surface, plan.season);
+          for (let i = 0; i < page.pose_count(); i++) {
+            const at = page.pose_paint(i);
+            const [width, height] = [page.pose_width(), page.pose_height()];
+            const pixels = new Uint8ClampedArray(page.memory.buffer.slice(at, at + width * height * 4));
+            postMessage(new ImageData(pixels, width, height), [pixels.buffer]);
+          }
+          close();
+        };`], { type: "text/javascript" }));
+
+      const settle = () => {
+        const next = plans[ground.currentSrc.match(/soil-(\d+)/)?.[1]];
+        if (!next || next === plan) return;
+        plan = next;
+        for (const box of plan.quiet) page.soil_quiet(...box);
+        start = page.soil_start(plan.width, plan.height, plan.unit, plan.surface, plan.season);
+        page.soil_adopt();
+        front = 0;
+        const canvases = [];
+        for (let y = 0; y < plan.height; y += kStrip) {
+          const strip = document.createElement("canvas");
+          strip.width = plan.width;
+          strip.height = Math.min(kStrip, plan.height - y);
+          strip.style.top = `${(y / plan.height) * 100}%`;
+          strip.style.height = `${(strip.height / plan.height) * 100}%`;
+          canvases.push(strip);
+        }
+        strips = canvases.map((strip) => strip.getContext("2d"));
+        under.replaceChildren(ground.parentElement, ...canvases, above);
+
+        const painted = (poses = []);
+        painter?.terminate();
+        painter = new Worker(studio);
+        painter.onmessage = ({ data }) => {
+          const pose = document.createElement("canvas");
+          pose.width = data.width;
+          pose.height = data.height;
+          pose.getContext("2d").putImageData(data, 0, 0);
+          painted.push(pose);
+        };
+        painter.postMessage({ module, plan });
+        live();
+      };
+      ground.addEventListener("load", settle); // again when another width of window asks for another picture
+      if (ground.complete) settle();
+      new IntersectionObserver(([entry]) => {
+        looking = entry.isIntersecting;
+        live();
+      }).observe(under);
+      addEventListener("scroll", live, { passive: true });
+      addEventListener("resize", live);
+    </script>
+  </body>
+</html>
